@@ -11,7 +11,7 @@ T I M E
 ```
 Enable or disable requests are usually `E` or `D`, and there is no strict rule where is this letter located. it can be in the middle or at the end of the message.
 
-Response is usually the same text-based command with `OK` at the end:
+Response is usually the same text-based command with added `OK` at the end:
 ```
 54494d454f4b
 T I M E O K
